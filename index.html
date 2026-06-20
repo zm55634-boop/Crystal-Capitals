@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institutional Wealth Management | Private Hedge Fund</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#070A13',
+                        cardBg: '#111726',
+                        accentGold: '#D4AF37',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkBg text-gray-300 font-sans antialiased">
+
+    <!-- Header / Navbar -->
+    <nav class="border-b border-gray-800 bg-darkBg/90 backdrop-blur sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-widest text-white uppercase">Vanguard<span class="text-accentGold">Alpha</span></div>
+        <div class="hidden md:flex space-x-8 text-xs uppercase tracking-wider font-semibold">
+            <a href="#metrics" class="hover:text-accentGold transition">Performance</a>
+            <a href="#affiliate-model" class="hover:text-accentGold transition">Affiliate Structure</a>
+            <a href="#portal" class="hover:text-accentGold transition">Portal</a>
+        </div>
+        <button class="bg-accentGold text-darkBg px-4 py-2 rounded text-xs font-bold uppercase tracking-wider hover:bg-white transition">Client Login</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-6xl mx-auto px-6 py-24 text-center">
+        <span class="text-accentGold text-xs font-bold tracking-widest uppercase bg-accentGold/10 px-3 py-1 rounded-full border border-accentGold/20">Absolute Return Strategy</span>
+        <h1 class="text-4xl md:text-6xl font-extrabold text-white mt-6 tracking-tight leading-tight">Institutional Grade Capital Deployment.</h1>
+        <p class="text-gray-400 mt-6 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">We manage capital using sophisticated Smart Money Concepts (SMC) and proprietary order flow analysis. High-water mark billing with zero guaranteed returns—pure performance-driven growth.</p>
+        <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#portal" class="bg-accentGold text-darkBg px-8 py-3 rounded text-sm font-bold tracking-wide uppercase hover:bg-white transition shadow-lg shadow-accentGold/10">Access Investor Portal</a>
+            <button class="border border-gray-700 hover:border-accentGold px-8 py-3 rounded text-sm font-bold tracking-wide uppercase transition">View Audited P&L</button>
+        </div>
+    </header>
+
+    <!-- Fund Metrics -->
+    <section id="metrics" class="max-w-6xl mx-auto px-6 py-12 border-t border-gray-900">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-cardBg p-6 rounded-xl border border-gray-800/60">
+                <p class="text-xs uppercase text-gray-400 font-bold tracking-wider">Asset Under Management</p>
+                <p class="text-2xl font-bold text-white mt-2 font-mono">$3,845,000+</p>
+            </div>
+            <div class="bg-cardBg p-6 rounded-xl border border-gray-800/60">
+                <p class="text-xs uppercase text-gray-400 font-bold tracking-wider">Target Performance Fee</p>
+                <p class="text-2xl font-bold text-accentGold mt-2 font-mono">20% - 30%</p>
+            </div>
+            <div class="bg-cardBg p-6 rounded-xl border border-gray-800/60">
+                <p class="text-xs uppercase text-gray-400 font-bold tracking-wider">Average Monthly Return</p>
+                <p class="text-2xl font-bold text-green-500 mt-2 font-mono">+8.4%</p>
+            </div>
+            <div class="bg-cardBg p-6 rounded-xl border border-gray-800/60">
+                <p class="text-xs uppercase text-gray-400 font-bold tracking-wider">Historical Max Drawdown</p>
+                <p class="text-2xl font-bold text-red-500 mt-2 font-mono">5.2%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affiliate Section Info -->
+    <section id="affiliate-model" class="max-w-6xl mx-auto px-6 py-16 bg-cardBg/30 rounded-2xl border border-gray-800/40 my-12">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-2xl md:text-3xl font-bold text-white tracking-tight">Our Transparent 10% Capped Profit-Share Architecture</h2>
+            <p class="text-gray-400 mt-4 text-sm leading-relaxed">Hum market ke aam multi-level systems ya upfront referral commissions ko support nahi karte jo client ka principal balance dilute karte hain. Hamare system mein naye investor ka **100% capital direct market mein trade hota hai**.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10 text-left">
+                <div class="p-4 border border-gray-800/80 rounded-lg">
+                    <h4 class="text-white font-semibold text-sm">1. Pure Profit Deduction</h4>
+                    <p class="text-xs text-gray-400 mt-2">Affiliate ko milne wala commission naye investor ke kamaye hue actual profits se allocate hota hai, flat investment se nahi.</p>
+                </div>
+                <div class="p-4 border border-gray-800/80 rounded-lg">
+                    <h4 class="text-white font-semibold text-sm">2. 10% Absolute Cap</h4>
+                    <p class="text-xs text-gray-400 mt-2">Ye lifetime model nahi hai. Jab tak affiliate ka total commission naye capital ka 10% poora nahi kar leta, tab tak profit cut transfer hota rahega.</p>
+                </div>
+                <div class="p-4 border border-gray-800/80 rounded-lg">
+                    <h4 class="text-white font-semibold text-sm">3. P&L Transparency</h4>
+                    <p class="text-xs text-gray-400 mt-2">Investors aur Affiliates apne live dashboards par real-time track kar sakte hain ke kitna profit hua aur kitna payout baki hai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
